@@ -17,6 +17,9 @@ export function LandingHero() {
             Travel Station World
           </span>
         </h1>
+        <p className="mt-3 text-[0.95rem] font-semibold uppercase tracking-[0.12em] text-white/90 sm:text-[1.15rem] lg:text-[1.3rem]">
+          TSXM Concierge Services Operator
+        </p>
         <p className="mx-auto mt-6 max-w-[52rem] text-[1.05rem] leading-relaxed text-white sm:text-[1.45rem]">
           We provide independent research, itinerary planning, and concierge advisory only. We do not
           sell, issue, or hold funds for airline tickets, hotel rooms, or vehicle rentals.
