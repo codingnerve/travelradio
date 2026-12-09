@@ -59,6 +59,7 @@ const organizationLd = {
       legalName: company.legalName,
       url: site.url,
       email: contact.email,
+      telephone: contact.phoneTel,
       address: {
         "@type": "PostalAddress",
         streetAddress: "61 Blandford Waye",
@@ -71,6 +72,7 @@ const organizationLd = {
         "@type": "ContactPoint",
         contactType: "customer support",
         email: contact.email,
+        telephone: contact.phoneTel,
         availableLanguage: ["English"],
       },
     },

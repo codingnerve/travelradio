@@ -1,4 +1,4 @@
-import { Mail } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 import Link from "next/link";
 import { company, contact } from "@/config/contact";
 import { footerImportantLinks, footerQuickLinks, site, socialLinks, type NavItem } from "@/config/site";
@@ -36,6 +36,13 @@ export function Footer() {
         <div>
           <Logo light />
           <a
+            href={contact.phoneHref}
+            className="mt-4 flex items-center gap-2.5 text-[0.95rem] font-bold text-white transition-colors hover:text-orange"
+          >
+            <Phone className="h-4 w-4 shrink-0 fill-current text-orange" aria-hidden />
+            {contact.phoneDisplay}
+          </a>
+          <a
             href={contact.emailHref}
             className="mt-4 flex items-center gap-2.5 text-[0.875rem] text-white/90 transition-colors hover:text-orange"
           >
@@ -61,6 +68,14 @@ export function Footer() {
 
         <div>
           <h2 className="font-display text-[1.1rem] font-bold !text-white">Customer Care</h2>
+          <a
+            href={contact.phoneHref}
+            className="mt-4 flex items-center gap-2.5 text-[0.95rem] font-bold text-white transition-colors hover:text-orange"
+          >
+            <Phone className="h-4 w-4 shrink-0 fill-current text-orange" aria-hidden />
+            {contact.phoneDisplay}
+          </a>
+          <p className="mt-1 pl-[26px] text-[0.76rem] text-white/70">{contact.availability}</p>
           <a
             href={contact.emailHref}
             className="mt-4 flex items-center gap-2.5 text-[0.875rem] text-white/90 transition-colors hover:text-orange"

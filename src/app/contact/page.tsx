@@ -1,4 +1,4 @@
-import { Clock, Mail } from "lucide-react";
+import { Clock, Mail, Phone } from "lucide-react";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { SocialIcon } from "@/components/layout/SocialIcon";
 import { PageBanner } from "@/components/shared/PageBanner";
@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Contact",
-  description: "Contact Travel Station's customer care team by email or through the contact form.",
+  description: "Contact Travel Station's customer care team by phone, email or through the contact form.",
   path: "/contact",
 });
 
@@ -34,6 +34,15 @@ export default function ContactPage() {
               </h3>
               <dl className="mt-5 space-y-5 text-[0.95rem]">
                 <div>
+                  <dt className="font-bold text-navy">Call Us (24/7)</dt>
+                  <dd className="mt-1.5 flex items-center gap-2.5 text-[#6b7280]">
+                    <Phone className="h-4 w-4 shrink-0" aria-hidden />
+                    <a href={contact.phoneHref} className="text-[1.1rem] font-bold text-navy hover:text-orange">
+                      {contact.phoneDisplay}
+                    </a>
+                  </dd>
+                </div>
+                <div>
                   <dt className="font-bold text-navy">Email Us</dt>
                   <dd className="mt-1.5 flex items-center gap-2.5 text-[#6b7280]">
                     <Mail className="h-4 w-4 shrink-0" aria-hidden />
@@ -51,7 +60,7 @@ export default function ContactPage() {
                 </div>
               </dl>
               <p className="mt-5 rounded-xl bg-orange/10 px-5 py-4 text-[0.92rem] leading-relaxed text-[#4b5563]">
-                We are available via email. Our team is ready to assist you with all your travel needs.
+                Call us any time on {contact.phoneDisplay} or reach us by email. Our team is ready to assist you with all your travel needs.
               </p>
               <p className="mt-6 text-[0.95rem] font-bold text-navy">Follow Us</p>
               <ul className="mt-3 flex gap-3">

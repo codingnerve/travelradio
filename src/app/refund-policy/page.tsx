@@ -1,4 +1,5 @@
 import { LegalPage } from "@/components/shared/LegalPage";
+import { contact } from "@/config/contact";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -63,7 +64,7 @@ export default function RefundPolicyPage() {
           ],
           list: [
             "**Email:** radioservices@travelstation.world / customercare@travelstation.world",
-            "**Phone:** +1 (855) 470-0315",
+            `**Phone:** ${contact.phoneDisplay}`,
             "**Required Details:** Include your full name, order/invoice number, date of service, and a brief reason for your request.",
           ],
           after: [

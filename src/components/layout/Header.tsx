@@ -1,6 +1,6 @@
 "use client";
 
-import { Menu, X } from "lucide-react";
+import { Menu, Phone, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -24,19 +24,38 @@ export function Header() {
 
   return (
     <header className="bg-white">
-      <div className="h-[15px] bg-[#4a3426]" aria-hidden />
+      <div className="hidden h-[15px] bg-[#4a3426] sm:block" aria-hidden />
+      <a
+        href={contact.phoneHref}
+        className="flex items-center justify-center gap-2 bg-[#4a3426] px-4 py-2 text-[0.9rem] font-semibold text-white sm:hidden"
+      >
+        <Phone className="h-4 w-4 fill-current text-orange" aria-hidden />
+        Call Us 24/7: <span className="font-bold">{contact.phoneDisplay}</span>
+      </a>
 
       <div className="border-b border-line">
         <div className="mx-auto flex h-[80px] max-w-[1520px] items-center gap-4 px-4 min-[1552px]:px-0">
           <Logo />
-          <div className="hidden flex-1 text-center sm:block">
-            <p className="text-[0.95rem] leading-snug text-[#6b7280]">Quick Questions? Email Us</p>
-            <a
-              href={contact.emailHref}
-              className="text-[1.15rem] font-medium leading-snug text-navy transition-colors hover:text-orange"
-            >
-              {contact.email}
-            </a>
+          <div className="hidden flex-1 items-center justify-center gap-10 sm:flex">
+            <div className="text-center">
+              <p className="text-[0.95rem] leading-snug text-[#6b7280]">Call Us 24/7</p>
+              <a
+                href={contact.phoneHref}
+                className="inline-flex items-center gap-2 text-[1.15rem] font-bold leading-snug text-navy transition-colors hover:text-orange"
+              >
+                <Phone className="h-4 w-4 fill-current text-orange" aria-hidden />
+                {contact.phoneDisplay}
+              </a>
+            </div>
+            <div className="hidden text-center lg:block">
+              <p className="text-[0.95rem] leading-snug text-[#6b7280]">Quick Questions? Email Us</p>
+              <a
+                href={contact.emailHref}
+                className="text-[1.15rem] font-medium leading-snug text-navy transition-colors hover:text-orange"
+              >
+                {contact.email}
+              </a>
+            </div>
           </div>
           <button
             type="button"

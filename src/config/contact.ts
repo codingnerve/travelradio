@@ -11,13 +11,14 @@
  */
 
 const phoneDisplay =
-  process.env.NEXT_PUBLIC_SUPPORT_PHONE_DISPLAY ?? "+1 (833) 595-1923";
-const phoneTel = process.env.NEXT_PUBLIC_SUPPORT_PHONE_TEL ?? "+18335951923";
+  process.env.NEXT_PUBLIC_SUPPORT_PHONE_DISPLAY ?? "+1 (323) 919-8710";
+const phoneTel = process.env.NEXT_PUBLIC_SUPPORT_PHONE_TEL ?? "+13239198710";
 const email =
   process.env.NEXT_PUBLIC_SUPPORT_EMAIL ?? "customercare@travelstation.world";
 
 export const contact = {
   phoneDisplay,
+  phoneTel,
   phoneHref: `tel:${phoneTel}`,
   email,
   emailHref: `mailto:${email}`,
