@@ -90,9 +90,12 @@ export function Footer() {
 
       <div className="bg-[#2f4456]">
         <p className="mx-auto max-w-[1280px] px-4 py-[22px] text-[0.76rem] leading-[1.65] text-white/80 sm:px-8">
-          <strong className="font-bold text-white/90">Disclaimer:</strong> {site.name} operates as a
-          third-party travel service provider offering guidance and solutions for various
-          flight-related needs. While we strive to ensure the accuracy and reliability of all
+          <strong className="font-bold text-white/90">Disclaimer:</strong> {site.name} is an independent
+          personal concierge and facilitation service offering travel reservation, in-car satellite
+          radio setup, dining reservation and roadside/locksmith dispatch assistance. We are not
+          affiliated with, endorsed by, or acting as the official office of any airline, hotel, car
+          rental agency, restaurant, satellite radio provider, locksmith or roadside recovery
+          network. While we strive to ensure the accuracy and reliability of all
           information presented, we do not guarantee absolute completeness. {site.name} is not liable
           for any losses, damages, or issues arising from the use of our website or any external
           linked sites.
@@ -128,7 +131,7 @@ export function Footer() {
 
       <div className="border-t border-white/10 bg-[#2f4456]">
         <p className="mx-auto max-w-[1280px] px-4 py-3 text-center text-[0.8rem] font-semibold tracking-wide text-white/90 sm:px-8">
-          A Global Relocation, Expats &amp; Lifestyle Advisory / Itinerary Consulting service
+          An Independent Personal Concierge &amp; Digital Setup Assistance Service
         </p>
       </div>
     </footer>

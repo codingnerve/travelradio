@@ -15,6 +15,7 @@ export type NavItem = { label: string; href: string };
 /** Header navigation. Pages not listed here (flights, hotels, FAQ …) are hidden for now. */
 export const mainNav: NavItem[] = [
   { label: "Home", href: "/" },
+  { label: "What We Do", href: "/what-we-do" },
   { label: "Terms and Conditions", href: "/terms" },
   { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Car Rental", href: "/car-rentals" },
@@ -24,6 +25,7 @@ export const mainNav: NavItem[] = [
 ];
 
 export const footerQuickLinks: NavItem[] = [
+  { label: "What We Do", href: "/what-we-do" },
   { label: "Car Rental", href: "/car-rentals" },
   { label: "Refund & Cancellation", href: "/refund-policy" },
   { label: "About", href: "/about" },

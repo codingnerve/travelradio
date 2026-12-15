@@ -29,6 +29,7 @@ export default function RefundPolicyPage() {
             "All payments collected by TRAVELSTATION LTD are strictly one-time service and consultation fees for hands-on concierge assistance, technical setup, account configuration, and dedicated agent time.",
           ],
           list: [
+            "**Post-Delivery Billing:** Our service fee is charged only after the requested service has been delivered to your satisfaction and you have verbally or digitally confirmed the exact total amount. You receive an itemized digital receipt for every charge.",
             "Our service fees are separate from, and do not include, any recurring subscription charges, hardware costs, or plan fees billed directly by third-party providers.",
             "By engaging our service, you acknowledge that you are paying for professional concierge time and technical assistance.",
           ],
@@ -37,8 +38,8 @@ export default function RefundPolicyPage() {
           heading: "Cancellation Policy",
           body: [],
           list: [
-            "**Before Service Begins:** You may cancel your service request at any time prior to the start of your scheduled consultation or technical setup session for a 100% full refund, with no cancellation penalty.",
-            "**During Active Consultation:** If you choose to terminate a live session before completion, any refund will be calculated on a pro-rata basis depending on the time and technical work already performed, minus a standard administrative fee of [$25 / 10%].",
+            "**Before Service Begins:** You may cancel your service request at any time before your scheduled consultation or technical setup session starts. No fee is charged and there is no cancellation penalty.",
+            "**During Active Consultation:** You may end a live session at any time before completion. Because our fee is only charged once the service is delivered and you have confirmed the total, no concierge fee is charged for a session you end before completion.",
             "**No Recurring Billing:** Our concierge fees are one-time charges per service request. You will never be enrolled in an automatic recurring billing plan by TRAVELSTATION LTD without a separate, explicitly signed written authorization.",
           ],
         },
@@ -53,7 +54,7 @@ export default function RefundPolicyPage() {
             "You were billed in error or without a completed Service Authorization Form.",
           ],
           after: [
-            "**Partial Refund:** If a multi-device or multi-step concierge package is partially completed and you opt not to proceed with the remaining items, a partial refund will be issued for the uncompleted portion of the service.",
+            "**Partially Completed Requests:** If a multi-device or multi-step concierge request is partially completed and you opt not to proceed with the remaining items, you are billed only for the items completed and confirmed with you. If you were billed for any uncompleted portion, that amount will be refunded.",
             "**Non-Refundable Circumstances:** Refunds will not be issued once the agreed-upon concierge setup or troubleshooting task has been successfully completed and verified with you during your session, or for issues caused by third-party provider outages, hardware defects, or changes made to your account after our session concludes.",
           ],
         },
