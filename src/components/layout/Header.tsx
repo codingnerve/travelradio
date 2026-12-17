@@ -25,27 +25,36 @@ export function Header() {
   return (
     <header className="bg-white">
       <div className="hidden h-[15px] bg-[#4a3426] sm:block" aria-hidden />
-      <a
-        href={contact.phoneHref}
-        className="flex items-center justify-center gap-2 bg-[#4a3426] px-4 py-2 text-[0.9rem] font-semibold text-white sm:hidden"
-      >
-        <Phone className="h-4 w-4 fill-current text-orange" aria-hidden />
-        Call Us 24/7: <span className="font-bold">{contact.phoneDisplay}</span>
-      </a>
+      <div className="bg-[#4a3426] px-4 py-1.5 text-center text-[0.9rem] font-semibold text-white sm:hidden">
+        <p>Call Us 24/7</p>
+        {contact.phoneLines.map((line) => (
+          <a key={line.country} href={line.href} className="flex items-center justify-center gap-2 py-1">
+            <Phone className="h-4 w-4 fill-current text-orange" aria-hidden />
+            <span>
+              {line.country}: <span className="font-bold">{line.display}</span>
+            </span>
+          </a>
+        ))}
+      </div>
 
       <div className="border-b border-line">
-        <div className="mx-auto flex h-[80px] max-w-[1520px] items-center gap-4 px-4 min-[1552px]:px-0">
+        <div className="mx-auto flex h-[80px] max-w-[1520px] sm:h-[96px] items-center gap-4 px-4 min-[1552px]:px-0">
           <Logo />
           <div className="hidden flex-1 items-center justify-center gap-10 sm:flex">
             <div className="text-center">
               <p className="text-[0.95rem] leading-snug text-[#6b7280]">Call Us 24/7</p>
-              <a
-                href={contact.phoneHref}
-                className="inline-flex items-center gap-2 text-[1.15rem] font-bold leading-snug text-navy transition-colors hover:text-orange"
-              >
-                <Phone className="h-4 w-4 fill-current text-orange" aria-hidden />
-                {contact.phoneDisplay}
-              </a>
+              {contact.phoneLines.map((line) => (
+                <a
+                  key={line.country}
+                  href={line.href}
+                  className="flex items-center gap-2 whitespace-nowrap text-[1.1rem] font-bold leading-snug text-navy transition-colors hover:text-orange"
+                >
+                  <Phone className="h-4 w-4 fill-current text-orange" aria-hidden />
+                  <span>
+                    {line.country}: {line.display}
+                  </span>
+                </a>
+              ))}
             </div>
             <div className="hidden text-center lg:block">
               <p className="text-[0.95rem] leading-snug text-[#6b7280]">Quick Questions? Email Us</p>

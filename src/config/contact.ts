@@ -16,14 +16,21 @@ const phoneTel = process.env.NEXT_PUBLIC_SUPPORT_PHONE_TEL ?? "+13239198710";
 const email =
   process.env.NEXT_PUBLIC_SUPPORT_EMAIL ?? "customercare@travelstation.world";
 
+const ukPhoneDisplay = "+44 7405 292948";
+
 export const contact = {
   phoneDisplay,
   phoneTel,
   phoneHref: `tel:${phoneTel}`,
+  /** Both lines, labelled by country, for the header and footer. */
+  phoneLines: [
+    { country: "US", display: phoneDisplay, href: `tel:${phoneTel}` },
+    { country: "UK", display: ukPhoneDisplay, href: "tel:+447405292948" },
+  ],
   email,
   emailHref: `mailto:${email}`,
   whatsappHref: "https://wa.me/447405292948",
-  whatsappDisplay: "+44 7405 292948",
+  whatsappDisplay: ukPhoneDisplay,
   whatsappLabel: "Message Travel Station Ltd on WhatsApp",
   availability: "24/7 Customer Support",
   availabilityNote:
