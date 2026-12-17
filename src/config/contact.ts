@@ -22,6 +22,8 @@ export const contact = {
   phoneHref: `tel:${phoneTel}`,
   email,
   emailHref: `mailto:${email}`,
+  whatsappHref: "https://wa.me/447405292948",
+  whatsappLabel: "Message Travel Station Ltd on WhatsApp",
   availability: "24/7 Customer Support",
   availabilityNote:
     "Our customer support line is available around the clock. Enquiries submitted online are reviewed by the support team and answered as soon as possible.",

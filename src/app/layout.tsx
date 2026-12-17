@@ -3,6 +3,7 @@ import { Roboto } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { JsonLd } from "@/components/shared/JsonLd";
+import { WhatsAppButton } from "@/components/shared/WhatsAppButton";
 import { company, contact } from "@/config/contact";
 import { site } from "@/config/site";
 import "./globals.css";
@@ -101,6 +102,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Footer />
+        <WhatsAppButton />
         <JsonLd data={organizationLd} />
       </body>
     </html>
