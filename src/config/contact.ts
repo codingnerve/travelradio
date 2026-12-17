@@ -23,6 +23,7 @@ export const contact = {
   email,
   emailHref: `mailto:${email}`,
   whatsappHref: "https://wa.me/447405292948",
+  whatsappDisplay: "+44 7405 292948",
   whatsappLabel: "Message Travel Station Ltd on WhatsApp",
   availability: "24/7 Customer Support",
   availabilityNote:

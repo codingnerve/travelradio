@@ -2,6 +2,7 @@ import { Clock, Mail, Phone } from "lucide-react";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { SocialIcon } from "@/components/layout/SocialIcon";
 import { PageBanner } from "@/components/shared/PageBanner";
+import { WhatsAppIcon } from "@/components/shared/WhatsAppButton";
 import { contact } from "@/config/contact";
 import { socialLinks } from "@/config/site";
 import { pageMetadata } from "@/lib/seo";
@@ -52,6 +53,21 @@ export default function ContactPage() {
                   </dd>
                 </div>
                 <div>
+                  <dt className="font-bold text-navy">WhatsApp Us</dt>
+                  <dd className="mt-1.5 flex items-center gap-2.5 text-[#6b7280]">
+                    <WhatsAppIcon className="h-4 w-4 shrink-0 text-[#25D366]" />
+                    <a
+                      href={contact.whatsappHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={contact.whatsappLabel}
+                      className="font-bold text-navy hover:text-orange"
+                    >
+                      {contact.whatsappDisplay}
+                    </a>
+                  </dd>
+                </div>
+                <div>
                   <dt className="font-bold text-navy">Business Hours</dt>
                   <dd className="mt-1.5 flex items-start gap-2.5 text-[#6b7280]">
                     <Clock className="mt-1 h-4 w-4 shrink-0" aria-hidden />
@@ -60,7 +76,7 @@ export default function ContactPage() {
                 </div>
               </dl>
               <p className="mt-5 rounded-xl bg-orange/10 px-5 py-4 text-[0.92rem] leading-relaxed text-[#4b5563]">
-                Call us any time on {contact.phoneDisplay} or reach us by email. Our team is ready to assist you with all your travel needs.
+                Call us any time on {contact.phoneDisplay}, message us on WhatsApp or reach us by email. Our team is ready to assist you with all your travel needs.
               </p>
               <p className="mt-6 text-[0.95rem] font-bold text-navy">Follow Us</p>
               <ul className="mt-3 flex gap-3">
